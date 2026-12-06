@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Archivos que genera el programa
+registros/
+informes/
+datos/
+
+README.md
