@@ -1,0 +1,41 @@
+{
+  "destino_internet": "8.8.8.8",
+  "informes_a_conservar": 20,
+  "dominios_dns": [
+    "www.google.com",
+    "www.cloudflare.com",
+    "www.microsoft.com",
+    "www.amazon.com",
+    "www.wikipedia.org"
+  ],
+  "servidores_dns": [
+    {"nombre": "Google", "ip": "8.8.8.8"},
+    {"nombre": "Cloudflare", "ip": "1.1.1.1"},
+    {"nombre": "Quad9", "ip": "9.9.9.9"},
+    {"nombre": "OpenDNS", "ip": "208.67.222.222"}
+  ],
+  "puertos_sensibles": {
+    "21": "FTP",
+    "23": "Telnet",
+    "445": "SMB (archivos compartidos)",
+    "3389": "Escritorio remoto (RDP)",
+    "5900": "VNC"
+  },
+  "umbrales": {
+    "gateway_bueno_ms": 5,
+    "gateway_alto_ms": 20,
+    "latencia_buena_ms": 60,
+    "latencia_alta_ms": 100,
+    "dns_bueno_ms": 40,
+    "dns_alto_ms": 100,
+    "conexiones_establecidas": 100,
+    "conexiones_en_espera": 50,
+    "conexiones_por_proceso": 50
+  },
+  "velocidad": {
+    "medidor": "auto",
+    "duracion_segundos": 8,
+    "conexiones": 4,
+    "limite_mb": 100
+  }
+}

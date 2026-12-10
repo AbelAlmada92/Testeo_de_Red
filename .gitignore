@@ -8,4 +8,9 @@ registros/
 informes/
 datos/
 
+# Compilación del ejecutable (PyInstaller)
+build/
+dist/
+*.spec
+
 README.md
